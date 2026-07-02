@@ -19,7 +19,7 @@ export function PaletteSwitcher() {
           <button
             type="button"
             aria-label="Change color theme"
-            className="flex h-14 w-14 items-center justify-center rounded-full border border-border bg-card text-card-foreground shadow-lg shadow-black/10 transition-transform hover:scale-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring md:h-16 md:w-16"
+            className="flex h-14 w-14 items-center justify-center border border-border bg-card text-card-foreground shadow-lg shadow-black/10 transition-transform hover:scale-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring md:h-16 md:w-16"
           >
             <PaletteIcon className="h-6 w-6" />
           </button>

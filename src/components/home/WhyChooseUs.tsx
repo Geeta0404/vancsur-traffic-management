@@ -95,7 +95,7 @@ export function WhyChooseUs() {
             >
               <motion.div
                 variants={itemFadeUp}
-                className="flex size-16 shrink-0 items-center justify-center rounded-full bg-primary/15 transition-all duration-300 group-hover:scale-110 group-hover:bg-primary"
+                className="flex size-16 shrink-0 items-center justify-center bg-primary/15 transition-all duration-300 group-hover:scale-110 group-hover:bg-primary"
               >
                 <Icon
                   className="size-8 text-primary transition-colors duration-300 group-hover:text-primary-foreground"

@@ -5,7 +5,7 @@ import { cn } from "@/lib/utils";
 export function Logo({ className }: { className?: string }) {
   return (
     <Link href="/" className={cn("flex items-center", className)}>
-      <span className="flex items-center rounded-lg bg-white px-3 py-2 shadow-sm">
+      <span className="flex items-center bg-white px-3 py-2 shadow-sm">
         <Image
           src="/images/logo.png"
           alt="Vancsur Traffic Management"

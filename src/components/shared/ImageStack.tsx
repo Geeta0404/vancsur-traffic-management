@@ -23,9 +23,9 @@ export function ImageStack({
     <div className={cn("relative mx-auto w-full max-w-md", className)}>
       <div
         aria-hidden="true"
-        className="absolute -top-5 -right-5 -z-10 h-[85%] w-[85%] rounded-2xl bg-primary"
+        className="absolute -top-5 -right-5 -z-10 h-[85%] w-[85%] bg-primary"
       />
-      <div className="relative aspect-[4/5] overflow-hidden rounded-2xl shadow-xl">
+      <div className="relative aspect-[4/5] overflow-hidden shadow-xl">
         <Image
           src={mainSrc}
           alt={mainAlt}
@@ -36,7 +36,7 @@ export function ImageStack({
         />
       </div>
       {secondarySrc && (
-        <div className="absolute -bottom-8 -left-8 hidden aspect-[4/3] w-2/5 overflow-hidden rounded-xl border-4 border-background shadow-xl sm:block">
+        <div className="absolute -bottom-8 -left-8 hidden aspect-[4/3] w-2/5 overflow-hidden border-4 border-background shadow-xl sm:block">
           <Image
             src={secondarySrc}
             alt={secondaryAlt ?? ""}

@@ -28,7 +28,7 @@ export function ServiceCard({ service, index }: { service: Service; index: numbe
       whileInView="show"
       viewport={{ once: true, amount: 0.3 }}
       variants={cardVariants}
-      className="group relative flex aspect-[4/5] flex-col overflow-hidden rounded-2xl shadow-sm transition-shadow duration-300 hover:shadow-2xl"
+      className="group relative flex aspect-[4/5] flex-col overflow-hidden shadow-sm transition-shadow duration-300 hover:shadow-2xl"
     >
       <Image
         src={service.image.src}
@@ -43,7 +43,7 @@ export function ServiceCard({ service, index }: { service: Service; index: numbe
       {/* orange tint that fades in on hover */}
       <div className="absolute inset-0 bg-primary/0 opacity-0 transition-opacity duration-300 group-hover:bg-primary/60 group-hover:opacity-100" />
 
-      <div className="relative mx-6 mt-6 mb-auto flex h-12 w-12 items-center justify-center rounded-xl bg-primary text-primary-foreground shadow-md transition-transform duration-300 group-hover:scale-110">
+      <div className="relative mx-6 mt-6 mb-auto flex h-12 w-12 items-center justify-center bg-primary text-primary-foreground shadow-md transition-transform duration-300 group-hover:scale-110">
         <Icon className="size-6" />
       </div>
 

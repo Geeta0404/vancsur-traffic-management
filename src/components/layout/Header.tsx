@@ -44,7 +44,7 @@ export function Header() {
           <div className="flex items-center gap-10">
             {contactItems.map(({ icon: Icon, label, value, href }) => (
               <a key={label} href={href} className="flex items-center gap-3.5">
-                <span className="flex size-12 shrink-0 items-center justify-center rounded-md border-2 border-primary text-primary">
+                <span className="flex size-12 shrink-0 items-center justify-center border-2 border-primary text-primary">
                   <Icon className="size-5" />
                 </span>
                 <span className="leading-tight">
@@ -133,7 +133,7 @@ export function Header() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={label}
-                className="flex size-9 items-center justify-center rounded-full text-primary-foreground transition-colors hover:bg-secondary hover:text-secondary-foreground"
+                className="flex size-9 items-center justify-center text-primary-foreground transition-colors hover:bg-secondary hover:text-secondary-foreground"
               >
                 <Icon className="size-4" />
               </a>

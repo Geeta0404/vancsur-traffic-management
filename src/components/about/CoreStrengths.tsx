@@ -8,17 +8,17 @@ const strengths = [
   {
     icon: Users,
     title: "Experienced Team",
-    description: "Certified traffic control supervisors and flaggers with hands-on field experience.",
+    description: "Certified traffic control supervisors and flaggers.",
   },
   {
     icon: LayoutList,
     title: "Comprehensive Services",
-    description: "From lane closures to event traffic coordination, all under one dependable provider.",
+    description: "From lane closures to event traffic coordination.",
   },
   {
     icon: ShieldCheck,
     title: "Safety First",
-    description: "Strict adherence to WorkSafeBC and MOTI standards on every single job site.",
+    description: "Strict adherence to WorkSafeBC and MOTI standards.",
   },
 ];
 
@@ -78,7 +78,7 @@ export function CoreStrengths() {
             variants={headingFadeUp}
             className="text-3xl leading-tight font-black tracking-tight uppercase text-balance md:text-4xl"
           >
-            Three Core Strengths
+            Why Choose Us
           </motion.h2>
           <motion.p
             initial="hidden"
@@ -87,8 +87,10 @@ export function CoreStrengths() {
             variants={textSlideUp}
             className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-primary-foreground/85 md:text-base"
           >
-            What sets us apart on every project, from small road closures to large highway
-            operations.
+            We combine experience, professionalism, and a strong commitment to safety to deliver
+            dependable traffic management solutions. Our certified team ensures every project runs
+            smoothly, meets regulatory standards, and minimizes disruption while keeping workers,
+            motorists, and pedestrians protected at all times.
           </motion.p>
         </div>
 
@@ -109,7 +111,7 @@ export function CoreStrengths() {
             >
               <motion.div
                 variants={itemFadeUp}
-                className="flex size-16 shrink-0 items-center justify-center rounded-full bg-primary/15 transition-all duration-300 group-hover:scale-110 group-hover:bg-primary"
+                className="flex size-16 shrink-0 items-center justify-center bg-primary/15 transition-all duration-300 group-hover:scale-110 group-hover:bg-primary"
               >
                 <Icon
                   className="size-8 text-primary transition-colors duration-300 group-hover:text-primary-foreground"

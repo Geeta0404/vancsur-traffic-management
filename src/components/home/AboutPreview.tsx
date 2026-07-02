@@ -1,4 +1,7 @@
+"use client";
+
 import Link from "next/link";
+import { motion, type Variants } from "framer-motion";
 import { CheckCircle2, ArrowRight, Phone } from "lucide-react";
 import { ImageStack } from "@/components/shared/ImageStack";
 import { Button } from "@/components/ui/button";
@@ -7,6 +10,15 @@ import { siteConfig } from "@/lib/site-config";
 import { images } from "@/lib/images";
 
 const highlights = siteConfig.whyChooseUs.slice(0, 5).map((item) => item.title);
+
+const itemVariants: Variants = {
+  hidden: (i: number) => ({ opacity: 0, x: i % 2 === 0 ? -40 : 40 }),
+  show: (i: number) => ({
+    opacity: 1,
+    x: 0,
+    transition: { duration: 0.6, delay: 0.15 + i * 0.15, ease: [0.16, 1, 0.3, 1] },
+  }),
+};
 
 export function AboutPreview() {
   return (
@@ -31,14 +43,19 @@ export function AboutPreview() {
           </p>
 
           <ul className="mt-6 grid gap-3 sm:grid-cols-2">
-            {highlights.map((point) => (
-              <li
+            {highlights.map((point, i) => (
+              <motion.li
                 key={point}
+                custom={i}
+                initial="hidden"
+                whileInView="show"
+                viewport={{ once: true, amount: 0.4 }}
+                variants={itemVariants}
                 className="flex items-center gap-3 bg-secondary p-4 text-sm font-medium text-secondary-foreground"
               >
                 <CheckCircle2 className="size-5 shrink-0 text-primary" />
                 {point}
-              </li>
+              </motion.li>
             ))}
           </ul>
 

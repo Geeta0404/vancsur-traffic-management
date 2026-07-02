@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Phone, Mail, MapPin } from "lucide-react";
+import { ArrowRight, Phone, Mail, MapPin } from "lucide-react";
 import { FaFacebookF, FaXTwitter, FaInstagram } from "react-icons/fa6";
 import { Logo } from "@/components/layout/Logo";
 import { siteConfig } from "@/lib/site-config";
@@ -41,7 +41,7 @@ export function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={label}
-                className="flex h-9 w-9 items-center justify-center rounded-full bg-secondary-foreground/10 transition-colors hover:bg-primary hover:text-primary-foreground"
+                className="flex h-9 w-9 items-center justify-center bg-secondary-foreground/10 transition-all duration-300 hover:-translate-y-1 hover:scale-110 hover:bg-primary hover:text-primary-foreground"
               >
                 <Icon className="size-4" />
               </a>
@@ -49,7 +49,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="grid grid-cols-2 gap-8">
+        <div className="grid grid-cols-[3fr_2fr] gap-8">
           <div>
             <h3 className="mb-4 text-sm font-semibold tracking-wide uppercase text-secondary-foreground/60">
               Services
@@ -59,8 +59,9 @@ export function Footer() {
                 <li key={service.slug}>
                   <Link
                     href={`/services/${service.slug}`}
-                    className="text-secondary-foreground/80 transition-colors hover:text-primary"
+                    className="group inline-flex items-center whitespace-nowrap text-secondary-foreground/80 transition-colors duration-300 hover:text-primary"
                   >
+                    <ArrowRight className="mr-1.5 size-3.5 shrink-0 text-primary transition-transform duration-300 group-hover:translate-x-1" />
                     {service.shortTitle}
                   </Link>
                 </li>
@@ -75,7 +76,11 @@ export function Footer() {
             <ul className="space-y-2.5 text-sm">
               {siteConfig.nav.map((item) => (
                 <li key={item.href}>
-                  <Link href={item.href} className="text-secondary-foreground/80 transition-colors hover:text-primary">
+                  <Link
+                    href={item.href}
+                    className="group inline-flex items-center whitespace-nowrap text-secondary-foreground/80 transition-colors duration-300 hover:text-primary"
+                  >
+                    <ArrowRight className="mr-1.5 size-3.5 shrink-0 text-primary transition-transform duration-300 group-hover:translate-x-1" />
                     {item.label}
                   </Link>
                 </li>
@@ -91,13 +96,19 @@ export function Footer() {
           <ul className="space-y-3 text-sm text-secondary-foreground/80">
             <li className="flex items-start gap-2.5">
               <Phone className="mt-0.5 size-4 shrink-0 text-primary" />
-              <a href={siteConfig.phone.primaryHref} className="hover:text-primary">
+              <a
+                href={siteConfig.phone.primaryHref}
+                className="inline-block transition-all duration-300 hover:translate-x-1 hover:text-primary"
+              >
                 {siteConfig.phone.primary}
               </a>
             </li>
             <li className="flex items-start gap-2.5">
               <Mail className="mt-0.5 size-4 shrink-0 text-primary" />
-              <a href={`mailto:${siteConfig.email.primary}`} className="hover:text-primary">
+              <a
+                href={`mailto:${siteConfig.email.primary}`}
+                className="inline-block transition-all duration-300 hover:translate-x-1 hover:text-primary"
+              >
                 {siteConfig.email.primary}
               </a>
             </li>

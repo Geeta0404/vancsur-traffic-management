@@ -15,8 +15,8 @@ export default function AboutPage() {
   return (
     <>
       <PageBanner
-        eyebrow="About Vancsur"
-        title="Your Trusted Partner in Traffic Control"
+        eyebrow="Get to Know Us"
+        title="About Vancsur Traffic Management"
         description="Delivering safer roads and smarter traffic solutions with precision, reliability, and safety."
         breadcrumb="About"
         image={images.aboutTeam}
@@ -29,8 +29,14 @@ export default function AboutPage() {
             <p className="mt-6 text-balance leading-relaxed text-muted-foreground">
               At Vancsur Traffic Management, we specialize in delivering safe, reliable, and fully
               compliant traffic control solutions for construction, maintenance, and infrastructure
-              projects. Our team works closely with contractors, municipalities, and private clients
-              to deliver dependable and cost-effective solutions.
+              projects. Our team is committed to protecting workers, motorists, and pedestrians while
+              ensuring smooth and efficient traffic flow.
+            </p>
+            <p className="mt-4 text-balance leading-relaxed text-muted-foreground">
+              With certified Traffic Control Persons, skilled Lane Closure Technicians, and
+              professionally designed Traffic Management Plans, we provide complete support from
+              planning to on-site execution. We follow all safety regulations and industry standards
+              to ensure every project is handled with precision and care.
             </p>
             <p className="mt-4 text-balance leading-relaxed text-muted-foreground">
               Our focus is simple — safety, efficiency, and professionalism. Whether it&apos;s a
