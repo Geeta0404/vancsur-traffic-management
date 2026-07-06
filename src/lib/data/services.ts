@@ -87,17 +87,17 @@ export const services: Service[] = [
     title: "Special Events",
     shortTitle: "Special Events",
     summary:
-      "Supporting large-scale infrastructure developments such as bridges, tunnels, and transit systems with tailored traffic control plans that meet regulatory standards. Also for Nagar Kirtans, Parades, Rally etc.",
+      "Customized traffic control for community events, parades, and celebrations — including Nagar Kirtans, rallies, and festivals — plus large-scale infrastructure projects like bridges, tunnels, and transit systems.",
     body: [
       "At Vancsur Traffic Management, we understand that Special Events require detailed coordination, proactive planning, and seamless execution to ensure public safety and smooth traffic flow. From community gatherings to large-scale public celebrations, our team develops comprehensive Traffic Management Plans tailored specifically for events such as Nagar Kirtans, Parades, Rally gatherings, festivals, and cultural events. Each event presents unique challenges, including temporary road closures, high pedestrian volumes, transit detours, and emergency access requirements — all of which we carefully assess and manage.",
       "Our experienced team works closely with event organizers, municipal authorities, and emergency services to identify potential risks and implement effective traffic control strategies. We clearly define road closure points, detour routes, signage placement, barricade setups, and traffic control personnel positioning to minimize disruption while maintaining safe access for residents, businesses, and emergency responders. By anticipating congestion points and crowd movement patterns, we help prevent delays, confusion, and safety hazards.",
       "What sets Vancsur Traffic Management apart is our commitment to professionalism, compliance, and precision planning. We prioritize obtaining all necessary city permits and approvals, ensuring every event meets municipal regulations and safety standards. Rather than taking shortcuts, we focus on delivering customized solutions that reflect the specific needs of each Special Event. Our proven expertise, attention to detail, and dedication to safety allow event organizers to focus on hosting successful gatherings while we manage traffic operations efficiently and responsibly.",
     ],
     bullets: [
-      "Infrastructure projects: bridges, tunnels, and transit systems",
       "Community events: parades, rallies, and Nagar Kirtans",
       "Coordinated crowd and vehicle safety planning",
       "Scalable crews for events of any size",
+      "Infrastructure projects: bridges, tunnels, and transit systems",
     ],
     icon: PartyPopper,
     image: images.services["special-events"],

@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { ArrowRight, Phone, Mail, MapPin } from "lucide-react";
-import { FaFacebookF, FaXTwitter, FaInstagram } from "react-icons/fa6";
 import { Logo } from "@/components/layout/Logo";
 import { siteConfig } from "@/lib/site-config";
 import { services } from "@/lib/data/services";
@@ -29,24 +28,6 @@ export function Footer() {
           <p className="mt-4 text-sm leading-relaxed text-secondary-foreground/70">
             {siteConfig.description}
           </p>
-          <div className="mt-5 flex items-center gap-3">
-            {[
-              { href: siteConfig.social.facebook, Icon: FaFacebookF, label: "Facebook" },
-              { href: siteConfig.social.twitter, Icon: FaXTwitter, label: "Twitter" },
-              { href: siteConfig.social.instagram, Icon: FaInstagram, label: "Instagram" },
-            ].map(({ href, Icon, label }) => (
-              <a
-                key={label}
-                href={href}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={label}
-                className="flex h-9 w-9 items-center justify-center bg-secondary-foreground/10 transition-all duration-300 hover:-translate-y-1 hover:scale-110 hover:bg-primary hover:text-primary-foreground"
-              >
-                <Icon className="size-4" />
-              </a>
-            ))}
-          </div>
         </div>
 
         <div className="grid grid-cols-[3fr_2fr] gap-8">
@@ -96,26 +77,35 @@ export function Footer() {
           <ul className="space-y-3 text-sm text-secondary-foreground/80">
             <li className="flex items-start gap-2.5">
               <Phone className="mt-0.5 size-4 shrink-0 text-primary" />
-              <a
-                href={siteConfig.phone.primaryHref}
-                className="inline-block transition-all duration-300 hover:translate-x-1 hover:text-primary"
-              >
-                {siteConfig.phone.primary}
-              </a>
+              <span>
+                <span className="block text-xs font-semibold text-primary">{siteConfig.phone.primaryLabel}</span>
+                <a
+                  href={siteConfig.phone.primaryHref}
+                  className="inline-block transition-all duration-300 hover:translate-x-1 hover:text-primary"
+                >
+                  {siteConfig.phone.primary}
+                </a>
+              </span>
             </li>
             <li className="flex items-start gap-2.5">
               <Mail className="mt-0.5 size-4 shrink-0 text-primary" />
-              <a
-                href={`mailto:${siteConfig.email.primary}`}
-                className="inline-block transition-all duration-300 hover:translate-x-1 hover:text-primary"
-              >
-                {siteConfig.email.primary}
-              </a>
+              <span>
+                <span className="block text-xs font-semibold text-primary">{siteConfig.email.primaryLabel}</span>
+                <a
+                  href={`mailto:${siteConfig.email.primary}`}
+                  className="inline-block transition-all duration-300 hover:translate-x-1 hover:text-primary"
+                >
+                  {siteConfig.email.primary}
+                </a>
+              </span>
             </li>
             {siteConfig.addresses.map((address) => (
               <li key={address.label} className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 size-4 shrink-0 text-primary" />
-                <span>{address.line}</span>
+                <span>
+                  <span className="block text-xs font-semibold text-primary">{address.label}</span>
+                  {address.line}
+                </span>
               </li>
             ))}
           </ul>

@@ -5,7 +5,10 @@ import { ServicesGrid } from "@/components/home/ServicesGrid";
 import { AboutPreview } from "@/components/home/AboutPreview";
 
 export const metadata: Metadata = {
-  title: "Home",
+  title: "Traffic Control & Flagging Services — Surrey & Langley | Vancsur",
+  alternates: {
+    canonical: "/",
+  },
 };
 
 export default function HomePage() {

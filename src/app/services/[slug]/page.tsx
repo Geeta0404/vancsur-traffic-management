@@ -21,7 +21,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const service = getServiceBySlug(slug);
   if (!service) return {};
-  return { title: service.title, description: service.summary };
+  return {
+    title: service.title,
+    description: service.summary,
+    alternates: {
+      canonical: `/services/${slug}`,
+    },
+  };
 }
 
 export default async function ServiceDetailPage({ params }: Props) {

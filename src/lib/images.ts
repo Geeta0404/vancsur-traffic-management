@@ -23,7 +23,7 @@ export const images = {
     alt: "Road crew paving with an asphalt machine",
   },
   whyChooseUs: {
-    src: "https://images.unsplash.com/photo-1776716088526-71191faca890?q=80&w=1400&auto=format&fit=crop",
+    src: "/images/why-choose-us-banner.jpg",
     alt: "Construction worker in high-visibility vest at a street crossing",
   },
   ctaBanner: {

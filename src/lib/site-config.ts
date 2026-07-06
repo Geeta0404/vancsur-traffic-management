@@ -9,27 +9,26 @@ export const siteConfig = {
   phone: {
     primary: "778-999-6762",
     primaryHref: "tel:+17789996762",
+    primaryLabel: "24/7 Dispatch",
     secondary: "604-865-6600",
     secondaryHref: "tel:+16048656600",
+    secondaryLabel: "Surrey Yard",
   },
   whatsapp: {
     number: "17789996762",
     href: "https://wa.me/17789996762",
   },
   email: {
-    primary: "vancsurtraffic@gmail.com",
-    secondary: "vancsurtrafficmanagement@gmail.com",
+    primary: "info@vancsurtraffic.ca",
+    primaryLabel: "General Inquiries",
+    secondary: "dispatch@vancsurtraffic.ca",
+    secondaryLabel: "24/7 Dispatch",
   },
   addresses: [
-    { label: "Surrey Office", line: "Unit 401, 8148 128 St, Surrey, BC V3W 1R1" },
-    { label: "Langley Office", line: "20211 66 Avenue, Langley, BC" },
+    { label: "Langley Yard (Main)", line: "20211 66 Avenue, Langley, BC" },
+    { label: "Surrey Yard", line: "Unit 401, 8148 128 St, Surrey, BC V3W 1R1" },
   ],
   serviceArea: "Proudly serving Surrey, Langley, and the Lower Mainland, BC",
-  social: {
-    facebook: "https://facebook.com",
-    twitter: "https://twitter.com",
-    instagram: "https://instagram.com",
-  },
   nav: [
     { label: "Home", href: "/" },
     { label: "About", href: "/about" },

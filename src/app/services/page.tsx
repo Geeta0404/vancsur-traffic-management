@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: "Services",
   description:
     "Traffic Control Persons, Lane Closure Technicians, Traffic Management Plans, Special Events, 24/7 Emergency Response, and Equipment Rental & Sales.",
+  alternates: {
+    canonical: "/services",
+  },
 };
 
 export default function ServicesPage() {

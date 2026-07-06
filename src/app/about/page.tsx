@@ -9,6 +9,9 @@ export const metadata: Metadata = {
   title: "About Us",
   description:
     "Learn about Vancsur Traffic Management — a certified, WorkSafeBC-compliant traffic control company serving Surrey, Langley, and the Lower Mainland.",
+  alternates: {
+    canonical: "/about",
+  },
 };
 
 export default function AboutPage() {
@@ -43,10 +46,6 @@ export default function AboutPage() {
               small road project or a large highway operation, Vancsur Traffic Management is your
               trusted partner for dependable traffic control services.
             </p>
-            <blockquote className="mt-8 rounded-2xl border-l-4 border-primary bg-muted/60 p-6 text-lg font-medium text-foreground">
-              &ldquo;Delivering safer roads and smarter traffic solutions with precision,
-              reliability, and safety.&rdquo;
-            </blockquote>
           </div>
 
           <ImageStack

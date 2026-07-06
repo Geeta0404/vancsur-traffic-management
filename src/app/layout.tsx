@@ -9,24 +9,20 @@ import { WhatsAppButton } from "@/components/shared/WhatsAppButton";
 import { PaletteSwitcher } from "@/components/shared/PaletteSwitcher";
 import { Toaster } from "@/components/ui/sonner";
 import { siteConfig } from "@/lib/site-config";
+import { localBusinessJsonLd } from "@/lib/structured-data";
 import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
     default: `${siteConfig.name} | Professional Traffic Control Services`,
-    template: `%s | ${siteConfig.name}`,
+    template: `%s | ${siteConfig.shortName}`,
   },
   description: siteConfig.description,
-  keywords: [
-    "traffic control",
-    "traffic management",
-    "lane closure",
-    "TCP",
-    "flagging services",
-    "Surrey BC",
-    "Langley BC",
-  ],
+  robots: {
+    index: true,
+    follow: true,
+  },
   openGraph: {
     type: "website",
     url: siteConfig.url,
@@ -44,12 +40,16 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" className="overflow-x-clip" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: getThemeInitScript() }} />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessJsonLd) }}
+        />
       </head>
       <body
-        className={`${fontHeading.variable} ${fontBody.variable} font-sans antialiased`}
+        className={`${fontHeading.variable} ${fontBody.variable} overflow-x-clip font-sans antialiased`}
         suppressHydrationWarning
       >
         <PaletteProvider>

@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   title: "Contact Us",
   description:
     "Get a fast, no-obligation quote from Vancsur Traffic Management. Call, WhatsApp, or send us your project details.",
+  alternates: {
+    canonical: "/contact",
+  },
 };
 
 export default function ContactPage() {
@@ -15,7 +18,7 @@ export default function ContactPage() {
     <>
       <PageBanner
         eyebrow="Get In Touch"
-        title="Feel Free to Write Us Anytime"
+        title="Reach Out for a Fast, No-Obligation Quote"
         description="Professional and reliable traffic management services tailored to local road and construction projects."
         breadcrumb="Contact"
         image={images.contactSide}

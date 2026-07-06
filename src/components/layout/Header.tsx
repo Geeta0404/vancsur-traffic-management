@@ -4,7 +4,6 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ChevronDown, Mail, MapPin, Phone } from "lucide-react";
-import { FaFacebookF, FaXTwitter, FaInstagram } from "react-icons/fa6";
 import { Logo } from "@/components/layout/Logo";
 import { MobileNav } from "@/components/layout/MobileNav";
 import { siteConfig } from "@/lib/site-config";
@@ -12,15 +11,9 @@ import { services } from "@/lib/data/services";
 import { cn } from "@/lib/utils";
 
 const contactItems = [
-  { icon: Phone, label: "Phone Number", value: siteConfig.phone.primary, href: siteConfig.phone.primaryHref },
-  { icon: Mail, label: "Email Address", value: siteConfig.email.primary, href: `mailto:${siteConfig.email.primary}` },
-  { icon: MapPin, label: "Our Location", value: "Surrey, BC", href: "/contact" },
-];
-
-const socialLinks = [
-  { href: siteConfig.social.facebook, Icon: FaFacebookF, label: "Facebook" },
-  { href: siteConfig.social.twitter, Icon: FaXTwitter, label: "Twitter" },
-  { href: siteConfig.social.instagram, Icon: FaInstagram, label: "Instagram" },
+  { icon: Phone, label: siteConfig.phone.primaryLabel, value: siteConfig.phone.primary, href: siteConfig.phone.primaryHref },
+  { icon: Mail, label: siteConfig.email.primaryLabel, value: siteConfig.email.primary, href: `mailto:${siteConfig.email.primary}` },
+  { icon: MapPin, label: "Our Location", value: "Langley, BC", href: "/contact" },
 ];
 
 /** Two-row header: dark contact-info bar on top, orange nav bar below. */
@@ -125,20 +118,6 @@ export function Header() {
               );
             })}
           </nav>
-          <div className="hidden items-center gap-3.5 lg:flex">
-            {socialLinks.map(({ href, Icon, label }) => (
-              <a
-                key={label}
-                href={href}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={label}
-                className="flex size-9 items-center justify-center text-primary-foreground transition-colors hover:bg-secondary hover:text-secondary-foreground"
-              >
-                <Icon className="size-4" />
-              </a>
-            ))}
-          </div>
         </div>
       </header>
     </>
