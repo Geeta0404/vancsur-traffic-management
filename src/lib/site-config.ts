@@ -19,9 +19,9 @@ export const siteConfig = {
     href: "https://wa.me/17789996762",
   },
   email: {
-    primary: "info@vancsurtraffic.ca",
+    primary: "info@vancsurtraffic.com",
     primaryLabel: "General Inquiries",
-    secondary: "dispatch@vancsurtraffic.ca",
+    secondary: "dispatch@vancsurtraffic.com",
     secondaryLabel: "24/7 Dispatch",
   },
   addresses: [

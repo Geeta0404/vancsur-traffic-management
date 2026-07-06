@@ -26,7 +26,7 @@ export async function submitContactForm(values: ContactFormValues): Promise<Cont
     const resend = new Resend(apiKey);
     const { error } = await resend.emails.send({
       from: process.env.CONTACT_FROM_EMAIL ?? "onboarding@resend.dev",
-      to: process.env.CONTACT_TO_EMAIL ?? "info@vancsurtraffic.ca",
+      to: process.env.CONTACT_TO_EMAIL ?? "info@vancsurtraffic.com",
       replyTo: parsed.data.email || undefined,
       subject:
         parsed.data.urgency === "48h"
